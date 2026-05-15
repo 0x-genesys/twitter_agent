@@ -1,0 +1,17 @@
+# Viral Tweet Generator - Requirements
+
+# Core dependencies
+requests>=2.31.0
+
+# LLM Integration (Ollama)
+# Note: Ollama runs locally, no Python package needed
+
+# Optional: For enhanced LLM orchestration
+# langchain
+# llama-index
+
+# CLI Framework
+# typer (optional, for enhanced CLI)
+
+# Data Processing
+# python-dotenv (for environment variables)
